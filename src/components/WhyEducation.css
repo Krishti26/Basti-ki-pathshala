@@ -1,0 +1,35 @@
+.why-education {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background: #eaf4f4;
+  padding: 60px 20px;
+  gap: 30px;
+}
+
+.why-education .content {
+  flex: 1;
+  min-width: 280px;
+  max-width: 600px;
+}
+
+.why-education img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.why-education img:hover {
+  transform: scale(1.05);
+}
+
+.why-education h2 {
+  color: #2c3e50;
+}
+
+.why-education h3 {
+  color: #f39c12;
+  margin-top: 20px;
+}
